@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /member-area.html
+Disallow: /admin-approvals.html
+Disallow: /forgot-password.html
+Disallow: /reset-password.html
+Disallow: /newsletter-confirm.html
+Disallow: /newsletter-unsubscribe.html
+Disallow: /api/
+
+Sitemap: https://chogarkungfu.com/sitemap.xml
