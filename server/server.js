@@ -12,6 +12,7 @@
 
 import express from 'express';
 import { createHash, randomBytes } from 'node:crypto';
+import { readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -59,6 +60,45 @@ app.use(express.json({ limit: '32kb' }));
 if (isProduction) {
   app.set('trust proxy', Number(process.env.TRUST_PROXY_HOPS || 1));
 }
+
+/*
+  One address per page for search engines: www -> bare domain, /index.html -> /,
+  and /page -> /page.html when that file exists. Without this Google sees the
+  same page under several URLs and drops some of them as duplicates.
+*/
+const CANONICAL_HOST = process.env.CANONICAL_HOST || 'chogarkungfu.com';
+const htmlPages = new Set(
+  readdirSync(siteRoot).filter((name) => name.endsWith('.html')).map((name) => name.slice(0, -5))
+);
+
+app.use((req, res, next) => {
+  if ((req.method !== 'GET' && req.method !== 'HEAD') || req.path.startsWith('/api')) {
+    return next();
+  }
+  const query = req.originalUrl.slice(req.path.length);
+  let path = req.path;
+  let changed = false;
+
+  if (path === '/index.html' || path === '/index') {
+    path = '/';
+    changed = true;
+  } else if (path.length > 1 && !path.includes('.', path.lastIndexOf('/'))) {
+    const name = path.replace(/^\/+|\/+$/g, '');
+    if (htmlPages.has(name)) {
+      path = `/${name}.html`;
+      changed = true;
+    }
+  }
+
+  const host = String(req.hostname || '').toLowerCase();
+  const wrongHost = isProduction && host === `www.${CANONICAL_HOST}`;
+
+  if (changed || wrongHost) {
+    const base = wrongHost ? `https://${CANONICAL_HOST}` : '';
+    return res.redirect(301, `${base}${path}${query}`);
+  }
+  next();
+});
 
 /* ---------- helpers ---------- */
 
