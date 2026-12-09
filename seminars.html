@@ -3,11 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Seminars &amp; Instructor Programme – Cho Gar Wing Chun</title>
-  <meta name="description" content="Invite Sifu Nils Ring for a Cho Gar Wing Chun seminar in your country, or apply for the Cho Gar Wing Chun Instructor Programme. Seminars available across Europe.">
+  <title>Wing Chun Seminars in Europe & Instructor Programme</title>
+  <meta name="description" content="Invite Sifu Nils Ring for a Cho Gar Wing Chun seminar at your school anywhere in Europe, or apply to become an instructor or representative.">
   <link rel="canonical" href="https://chogarkungfu.com/seminars.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cho Gar Wing Chun">
+  <meta property="og:title" content="Wing Chun Seminars in Europe & Instructor Programme">
+  <meta property="og:description" content="Invite Sifu Nils Ring for a Cho Gar Wing Chun seminar at your school anywhere in Europe, or apply to become an instructor or representative.">
+  <meta property="og:url" content="https://chogarkungfu.com/seminars.html">
+  <meta property="og:image" content="https://chogarkungfu.com/images/gallery/chi-sau-pavilion-2026.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/fonts.css?v=9a52caf8">
-  <link rel="stylesheet" href="css/style.css?v=8c86e198">
+  <link rel="stylesheet" href="css/style.css?v=6fed4022">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Cho Gar Wing Chun seminars and instructor programme",
+      "serviceType": "Wing Chun seminar",
+      "provider": {
+        "@type": "SportsActivityLocation",
+        "@id": "https://chogarkungfu.com/#organization",
+        "name": "Cho Gar Wing Chun",
+        "url": "https://chogarkungfu.com/"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Europe"
+      },
+      "url": "https://chogarkungfu.com/seminars.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -41,7 +72,7 @@
     <div class="container">
       <span class="eyebrow">Seminars</span>
       <h2 class="section-title">Invite Sifu Nils Ring</h2>
-      <p class="section-subtitle">As the Official Representative of Cho Gar Wing Chun in Germany, Sifu Nils Ring travels across Europe to teach seminars — bringing this rare, authentic lineage directly to your school or club.</p>
+      <p class="section-subtitle">As the Official Representative of Cho Gar Wing Chun in Germany and Chief Instructor of the VTAA in Germany, Sifu Nils Ring travels across Europe to teach Wing Chun seminars — bringing this rare, authentic lineage directly to your school or club.</p>
       <div class="grid grid-3">
         <div class="card">
           <div class="card-icon">🥋</div>
@@ -89,8 +120,10 @@
       <p class="section-subtitle">Tell us a bit about yourself and what you're interested in — Sifu Nils Ring personally reviews every application.</p>
 
       <div class="form-card">
-        <div id="seminar-success" class="demo-hint" style="display:none;">
-          Thank you for your application! This is a demo website without a live mail connection — in production, your request would now be sent to us by email.
+        <div id="seminar-error" class="form-error"></div>
+        <div id="seminar-success" class="form-success">
+          <strong>Thank you for your application.</strong><br>
+          Sifu Nils Ring personally reviews every application and will reply to the address you gave.
         </div>
         <form id="seminar-form">
           <div class="form-group">
@@ -122,6 +155,7 @@
               <option value="seminar">Seminar</option>
               <option value="training">Training</option>
               <option value="instructor">Instructor Programme</option>
+              <option value="representative">Representative for my country</option>
             </select>
           </div>
           <button type="submit" class="btn btn-primary btn-block">Send Application</button>
@@ -134,11 +168,11 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-col">
-          <h4>Cho Gar Wing Chun</h4>
+          <h2>Cho Gar Wing Chun</h2>
           <p>Official Representation of Cho Gar Wing Chun in Germany. Seminars available across Europe.</p>
         </div>
         <div class="footer-col">
-          <h4>Navigation</h4>
+          <h2>Navigation</h2>
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="seminars.html">Seminars</a></li>
@@ -148,15 +182,15 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Contact</h4>
+          <h2>Contact</h2>
           <ul>
-            <li>Based in Lollar, Germany</li>
+            <li>Based in Ebsdorfergrund near Marburg, Germany</li>
             <li><a href="contact.html">Send us a message</a></li>
             <li><a href="https://www.facebook.com/profile.php?id=61596308056948" target="_blank" rel="noopener">Facebook</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Newsletter</h4>
+          <h2>Newsletter</h2>
           <p>Seminar announcements, training tips and Cho Gar Wing Chun news — straight to your inbox.</p>
           <form class="newsletter-form">
             <input type="email" name="newsletter-email" placeholder="Your email address" aria-label="Email address" required>
@@ -176,12 +210,39 @@
   <script src="js/vendor/ScrollTrigger.min.js?v=489bcf6d"></script>
   <script src="js/animations.js?v=36f12033"></script>
   <script src="js/main.js?v=b5b28fbc"></script>
+  <script src="js/auth.js?v=260a903a"></script>
   <script src="js/cookie-banner.js?v=c22de433"></script>
   <script>
-    document.getElementById('seminar-form').addEventListener('submit', function (e) {
+    document.getElementById('seminar-form').addEventListener('submit', async function (e) {
       e.preventDefault();
-      document.getElementById('seminar-success').style.display = 'block';
-      e.target.reset();
+      var f = e.target;
+      var ok = document.getElementById('seminar-success');
+      var err = document.getElementById('seminar-error');
+      var btn = f.querySelector('button[type="submit"]');
+      ok.style.display = 'none';
+      err.style.display = 'none';
+      btn.disabled = true;
+      btn.textContent = 'Sending …';
+      var interest = f.querySelector('#s-interest');
+      var message = 'Seminar / Programme application\n'
+        + 'Interest: ' + interest.options[interest.selectedIndex].text + '\n'
+        + 'Country: ' + f.querySelector('#s-country').value + '\n'
+        + 'City: ' + f.querySelector('#s-city').value + '\n\n'
+        + 'Martial arts experience:\n' + f.querySelector('#s-experience').value;
+      var result = await choGarSendContact({
+        name: f.querySelector('#s-name').value,
+        email: f.querySelector('#s-email').value,
+        message: message
+      });
+      btn.disabled = false;
+      btn.textContent = 'Send Application';
+      if (!result.ok) {
+        err.textContent = result.error;
+        err.style.display = 'block';
+        return;
+      }
+      ok.style.display = 'block';
+      f.reset();
     });
   </script>
 </body>
