@@ -52,6 +52,17 @@ const app = express();
 app.disable('x-powered-by');
 app.use(express.json({ limit: '32kb' }));
 
+/* Basic security headers for every response. */
+app.use((_req, res, next) => {
+  res.set('X-Content-Type-Options', 'nosniff');
+  res.set('X-Frame-Options', 'SAMEORIGIN');
+  res.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (isProduction) {
+    res.set('Strict-Transport-Security', 'max-age=31536000');
+  }
+  next();
+});
+
 /*
   In production the server sits behind a reverse proxy (nginx, Caddy, the
   platform's router). Trusting its X-Forwarded-For header keeps req.ip — and
