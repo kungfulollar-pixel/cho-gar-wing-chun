@@ -61,6 +61,9 @@ const switcher = '<p class="footer-legal" data-languages><a href="/" hreflang="e
 
 /* ---------- render ---------- */
 
+/* Section addresses of the language pages, in the order of their sections. */
+const ANCHORS = ['stil', 'lehrer', 'seminare', 'repraesentant', 'fragen'];
+
 function renderBody(page) {
   const blocks = page.body.split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
   const hero = { h1: '', lead: '' };
@@ -104,14 +107,14 @@ function renderBody(page) {
     image: (p) => '      <img src="' + p.file + '" alt="' + esc(p.alt) + '" width="1600" height="1200" loading="lazy" style="max-width:760px;width:100%;height:auto;margin:0 auto 32px;border-radius:var(--radius);">',
     buttons: (p) => '      <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px;">\n' +
       p.items.map(([label, url], i) => '        <a href="' + url + '" class="btn ' + (i ? 'btn-outline' : 'btn-primary') + '">' + esc(label) + '</a>').join('\n') + '\n      </div>',
-    cards: (p) => '      <div class="grid grid-' + (p.items.length % 3 === 0 ? 3 : 2) + '" style="margin:32px 0;">\n' +
+    cards: (p) => '      <div class="grid grid-' + (p.items.length % 3 === 0 ? 3 : 2) + '" style="margin:32px 0 64px;">\n' +
       p.items.map((c) => '        <div class="card">\n          <h3>' + inline(c.title) + '</h3>\n          <p>' + inline(c.text) + '</p>\n        </div>').join('\n') + '\n      </div>'
   };
 
   return '  <section class="page-hero">\n    <div class="container">\n' +
     '      <span class="breadcrumb">' + esc(page.meta.crumb) + '</span>\n' +
     '      <h1>' + inline(hero.h1) + '</h1>\n      <p>' + inline(hero.lead) + '</p>\n    </div>\n  </section>\n\n' +
-    sections.map((s, i) => '  <section class="section' + (i % 2 ? ' section-alt' : '') + '">\n    <div class="container">\n' +
+    sections.map((s, i) => '  <section' + (page.meta.lang === 'en' ? '' : ' id="' + ANCHORS[i] + '"') + ' class="section' + (i % 2 ? ' section-alt' : '') + '">\n    <div class="container">\n' +
       '      <span class="eyebrow">' + esc(s.eyebrow) + '</span>\n' +
       '      <h2 class="section-title" style="margin-bottom:28px;">' + inline(s.title) + '</h2>\n' +
       s.parts.map((p) => part[p.type](p)).join('\n') + '\n    </div>\n  </section>').join('\n\n');
