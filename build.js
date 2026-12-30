@@ -14,6 +14,8 @@
   from three days earlier.
 */
 
+/* Generates the pages from server/content/pages.txt before anything else runs. */
+import './server/content/generate.js';
 import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
