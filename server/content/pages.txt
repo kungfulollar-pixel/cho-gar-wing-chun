@@ -1,0 +1,416 @@
+Texts of the generated pages. One block per page, starting with "=== address".
+First the settings, then an empty line, then the text:
+# headline   > intro   ## small line | section title   ### card   - list   @ button > address   !! image | description
+
+=== /cho-gar-wing-chun.html
+lang: en
+crumb: What is Cho Gar Wing Chun?
+title: What Is Cho Gar (Ban Chung) Wing Chun? History & Training
+description: Cho Gar, or Ban Chung Wing Chun, is the Wing Chun of the Cho Family. Its origins, how it is trained, and how it differs from Ip Man Wing Chun.
+updated: 2026-12-30
+
+# What Is Cho Gar Wing Chun?
+
+> Cho Gar Wing Chun is the Wing Chun of the Cho Family, also called Ban Chung Wing Chun. The family traces it back to the Red Boats of the Cantonese opera and has handed it down personally, from teacher to student, for generations.
+
+## In Short | One Style, Several Names
+
+"Gar" means family, so Cho Gar is simply "the Cho Family". You will find the same tradition under the names Cho Family Wing Chun, Cho Ga Wing Chun and Ban Chung Wing Chun. The spelling changes with the Chinese dialect and with whoever wrote it down.
+
+Do not confuse it with Choy Gar or Chow Gar. Those are separate southern Chinese styles with similar-sounding names.
+
+!! images/gallery/cho-family-training-hall.jpg | The Cho Family in their training hall
+
+## Origins | From the Red Boats to the Cho Family
+
+In the 19th century, Cantonese opera troupes travelled the rivers of southern China on red boats. Many performers were trained fighters, and several Wing Chun lineages name these boats as their source. The Cho Family is one of them.
+
+Published accounts of the lineage name an opera performer, Yik Kam, who taught members of the Cho Family in Panyu near Guangzhou. A later generation, Cho On, took the art to Malaysia. From there it also reached Singapore, where it is still trained today.
+
+As with every Wing Chun lineage, much of this history was passed on by word of mouth, and accounts differ in the details. An overview of the branches can be found in the article [Branches of Wing Chun](https://en.wikipedia.org/wiki/Branches_of_Wing_Chun) and in the [lineage notes at eWingChun](https://www.ewingchun.com/wiki/cho-family-ban-chung-lineage).
+
+## Training | Skills Before Techniques
+
+A technique can be learned in an afternoon. A skill has to be developed. That is the idea at the centre of our training: not collecting more and more movements, but building a body that can make the simple ones work, even under pressure.
+
+### Structure and balance
+A stable stance and good alignment, so that force can be received, passed on and returned.
+
+### Relaxation
+Loose muscles react faster and feel more. Tension is the first thing to unlearn.
+
+### Centreline and elbows
+The elbows stay in and the centre stays covered. Attack and defence take the shortest path.
+
+### Timing and distance
+Knowing when to move matters more than knowing many moves.
+
+### Sensitivity
+Chi Sau, the "sticky hands" partner exercise, trains the feeling for pressure and direction.
+
+### Forms and weapons
+The forms store the principles of the system. The long pole and the butterfly swords extend them.
+
+!! images/gallery/chi-sau-pavilion-2026.jpg | Chi Sau practice under a pavilion in Singapore
+
+## Comparison | Cho Gar and Ip Man Wing Chun
+
+Most people who train Wing Chun today belong to a branch that goes back to Ip Man, who made the art known around the world from Hong Kong. Cho Gar shares the same roots but took a different path. It stayed inside a family and was never taught on a large scale.
+
+- **Spread:** Ip Man Wing Chun is taught worldwide. Cho Gar has few teachers outside Southeast Asia.
+- **Forms:** The Ip Man system divides its empty-hand material into three forms. Published descriptions of the Cho lineage mention one long Siu Lim Tao instead.
+- **Emphasis:** In Sifu Nils Ring's experience, Cho Gar puts more weight on developing abilities and less on fixed sequences.
+- **Common ground:** Centreline, economy of motion, relaxation and Chi Sau are at home in both.
+
+Sifu Nils Ring knows both sides. He was accepted into the Ip Man Family in Foshan in 2008 and into the Cho Family in 2025. For him the question is not which lineage is best, but what a person can develop through good training.
+
+## For Whom | Beginners and Experienced Practitioners
+
+If you are new, you start with stance, structure and coordination. No previous knowledge is needed. If you have trained another Wing Chun lineage or a different martial art for years, Cho Gar can show you what lies underneath the movements you already know.
+
+## Europe | Where Can You Learn It?
+
+Regular classes and private lessons take place in Ebsdorfergrund near Marburg, Germany. For everyone else in Europe there are seminars at your own school, private lessons during a visit, and [training journeys to Asia](training-journeys.html). If you would like to teach the style yourself one day, read how to [represent Cho Gar in your country](represent-cho-gar.html).
+
+@ Invite Sifu Nils Ring > seminars.html
+@ About your teacher > about.html
+
+=== /represent-cho-gar.html
+lang: en
+crumb: Represent Cho Gar
+title: Represent Cho Gar Wing Chun in Your European Country
+description: The Cho Family is looking for a few dedicated martial artists to represent Cho Gar Wing Chun in their country. Who we look for and how it works.
+updated: 2026-12-30
+
+# Represent Cho Gar Wing Chun in Your Country
+
+> In most European countries there is no one yet who teaches the Wing Chun of the Cho Family. We are looking for a small number of people who want to learn it properly and pass it on.
+
+## The Idea | A Few Good People Instead of a Franchise
+
+Cho Gar has always been passed on within a family. That will not change in Europe. We are not selling licences or territories. We are looking for people who fit: serious, patient and willing to keep learning.
+
+Sifu Nils Ring represents the Cho Family in Germany. He prepares suitable candidates himself and then introduces them to his Kung Fu family in Asia.
+
+!! images/gallery/training-hall-asia-2025.jpg | Sifu Nils Ring in the training hall of the Cho Family, 2025
+
+## Who We Look For | Character First
+
+### You train seriously
+You have experience in Wing Chun or another martial art and practise regularly, not only when a seminar comes up.
+
+### You want to keep learning
+You are ready to look at familiar movements with fresh eyes, even if you already teach.
+
+### You want to pass it on
+You have your own school or group, or you would like to build one in your country.
+
+### You respect the tradition
+You teach what you have learned, name your sources and stay in touch with the family.
+
+## The Way | How It Works
+
+### 1. You write to us
+Tell us who you are, where you live, what you have trained and why Cho Gar interests you.
+
+### 2. We get to know each other
+We talk, and then we train together: at a seminar, in private lessons in Germany or at your school.
+
+### 3. You learn the system
+Step by step, with personal correction. How long it takes depends on your experience and your practice.
+
+### 4. You meet the family
+Those who are ready travel with Sifu Nils Ring to his Kung Fu family. Whether someone is accepted is always the family's decision.
+
+## Good to Know | Frequently Asked Questions
+
+### Do I have to give up my present style?
+No. Seminars are open to every lineage, and many principles will feel familiar. What counts is that you keep the styles apart honestly when you teach.
+
+### Which languages do you teach in?
+English and German. Please send your application in one of these two languages.
+
+### Do I need my own school?
+No. It helps, but a small training group or the serious wish to start one is enough for a first conversation.
+
+### What does it cost?
+That depends on how and where we train. We discuss it openly once we have got to know each other.
+
+## First Step | Write to Sifu Nils Ring
+
+He reads every application himself. In the form, choose "Representative for my country".
+
+@ Apply now > seminars.html#seminar-form
+@ What is Cho Gar? > cho-gar-wing-chun.html
+
+=== /de/
+lang: de
+name: Deutsch
+crumb: Offizielle Vertretung der Cho Family
+title: Cho Gar Wing Chun – Seminare in Deutschland und Europa
+description: Cho Gar (Ban Chung) Wing Chun der Cho Family mit Sifu Nils Ring: Seminare an deiner Schule, Privatunterricht und der Weg zum Repräsentanten.
+updated: 2026-12-30
+nav: Der Stil > /de/#stil | Seminare > /de/#seminare | Repräsentant werden > /de/#repraesentant | Galerie > gallery.html | Kontakt > contact.html
+pages: Seiten
+footer: Offizielle Vertretung des Cho Gar Wing Chun in Deutschland. Seminare in ganz Europa.
+
+# Cho Gar Wing Chun in Deutschland und Europa
+
+> Das Wing Chun der Cho Family, auch Ban Chung Wing Chun genannt, ist in Europa kaum bekannt. Sifu Nils Ring gehört zur Familie und gibt ihr Wissen persönlich weiter.
+
+## Der Stil | Was ist Cho Gar Wing Chun?
+
+Cho Gar heißt „Familie Cho“. Nach der Überlieferung der Familie reicht ihr Wing Chun bis zu den roten Dschunken zurück, auf denen im 19. Jahrhundert die kantonesischen Operntruppen durch Südchina reisten. Seitdem wurde es innerhalb der Familie weitergegeben und nie in großem Stil unterrichtet.
+
+Im Training zählen Fähigkeiten mehr als Techniken. Eine Technik kann man lernen, eine Fähigkeit muss man entwickeln: Struktur, Entspannung, Balance, Timing und das Gefühl für Druck. Dazu gehören Chi Sau, die Formen und die Waffen des Systems.
+
+!! images/gallery/chi-sau-pavilion-2026.jpg | Chi-Sau-Training unter einem Pavillon in Singapur
+
+## Dein Lehrer | Sifu Nils Ring
+
+### Cho Family
+2025 in einer Teezeremonie aufgenommen. Er ist der Einzige in Deutschland, der die Cho Family vertreten darf.
+
+### Ip Man Family
+2008 in Foshan, der Heimatstadt von Ip Man, als erster Deutscher aufgenommen.
+
+### VTAA und Five Thunder
+Chief Instructor der Ving Tsun Athletic Association (Hongkong) in Deutschland und deutscher Repräsentant der Five Thunder Chinese Martial Arts Association.
+
+Er trainiert seit über 35 Jahren Kampfkunst. Seine Heimatschule ist [Kung Fu Spirit](https://www.kungfu-spirit.de/) in Wittelsberg im Ebsdorfergrund bei Marburg.
+
+## Seminare | Hol Cho Gar an deine Schule
+
+Sifu Nils Ring kommt für Seminare an Schulen und Vereine in Deutschland, Österreich, der Schweiz und im übrigen Europa. Teilnehmen können Anfänger, Fortgeschrittene und Lehrer aus allen Wing-Chun-Linien und anderen Kampfkünsten. Unterrichtet wird auf Deutsch oder Englisch.
+
+- Du schreibst uns, wo du trainierst und was euch interessiert.
+- Wir stimmen Thema, Termin und Rahmen gemeinsam ab.
+- Wer lieber allein lernt, kommt zum Privatunterricht nach Wittelsberg.
+
+@ Seminar anfragen > seminars.html#seminar-form
+
+## Repräsentant | Vertritt Cho Gar in deinem Land
+
+Wir suchen wenige, gute Leute, die den Stil gründlich lernen und in ihrem Land weitergeben wollen. Sifu Nils Ring bereitet sie vor und nimmt sie mit zu seiner Kung-Fu-Familie nach Asien. Wen die Familie aufnimmt, entscheidet sie selbst.
+
+Du brauchst dafür keine eigene Schule, aber Trainingserfahrung, Geduld und den Willen, weiter zu lernen.
+
+@ Jetzt bewerben > seminars.html#seminar-form
+
+## Fragen | Häufig gefragt
+
+### Worin unterscheidet sich Cho Gar vom Ip Man Wing Chun?
+Beide haben dieselben Wurzeln und teilen Zentrallinie, Entspannung und Chi Sau. Cho Gar blieb in der Familie und legt mehr Gewicht auf Fähigkeiten als auf feste Abläufe.
+
+### Kann ich als Anfänger einsteigen?
+Ja. Du beginnst mit Stand, Struktur und Koordination. Vorkenntnisse sind nicht nötig.
+
+### Muss ich meinen bisherigen Stil aufgeben?
+Nein. Viele Prinzipien werden dir bekannt vorkommen. Seminare stehen allen Linien offen.
+
+### Wo findet das regelmäßige Training statt?
+In Wittelsberg im Ebsdorfergrund bei Marburg. Trainingszeiten und Probetraining findest du auf [kungfu-spirit.de](https://www.kungfu-spirit.de/).
+
+=== /fr/
+lang: fr
+name: Français
+crumb: Représentation officielle de la famille Cho
+title: Cho Gar Wing Chun – Stages en France, Belgique et Suisse
+description: Le Wing Chun de la famille Cho (Ban Chung) avec Sifu Nils Ring : stages dans votre école partout en Europe et voie pour représenter le style.
+updated: 2026-12-30
+nav: Le style > /fr/#stil | Stages > /fr/#seminare | Représenter le style > /fr/#repraesentant | Galerie > gallery.html | Contact > contact.html
+pages: Pages
+footer: Représentation officielle du Cho Gar Wing Chun en Allemagne. Stages dans toute l'Europe.
+
+# Cho Gar Wing Chun en Europe
+
+> Le Wing Chun de la famille Cho, aussi appelé Ban Chung Wing Chun, est encore presque inconnu en Europe. Sifu Nils Ring est membre de cette famille et transmet son art en personne.
+
+## Le style | Qu'est-ce que le Cho Gar Wing Chun ?
+
+Cho Gar signifie « famille Cho ». Selon la tradition familiale, son Wing Chun remonte aux jonques rouges sur lesquelles les troupes d'opéra cantonais parcouraient le sud de la Chine au XIXe siècle. Depuis, il se transmet au sein de la famille et n'a jamais été enseigné à grande échelle.
+
+À l'entraînement, les capacités comptent plus que les techniques. Une technique s'apprend, une capacité se développe : structure, relâchement, équilibre, sens du moment et sensibilité à la pression. Le Chi Sau, les formes et les armes du système en font partie.
+
+!! images/gallery/chi-sau-pavilion-2026.jpg | Entraînement de Chi Sau sous un pavillon à Singapour
+
+## Votre enseignant | Sifu Nils Ring
+
+### Famille Cho
+Accueilli en 2025 lors d'une cérémonie du thé, il est le représentant officiel de la famille Cho en Allemagne.
+
+### Famille Ip Man
+Accueilli en 2008 à Foshan, la ville d'Ip Man, il a été le premier Allemand admis.
+
+### VTAA et Five Thunder
+Chief Instructor de la Ving Tsun Athletic Association (Hong Kong) en Allemagne et représentant allemand de la Five Thunder Chinese Martial Arts Association.
+
+Il pratique les arts martiaux depuis plus de 35 ans. Son école se trouve près de Marbourg, en Allemagne.
+
+## Stages | Invitez le Cho Gar dans votre école
+
+Sifu Nils Ring se déplace pour des stages dans les écoles et les clubs en France, en Belgique, en Suisse, au Luxembourg et ailleurs en Europe. Les stages sont ouverts aux débutants, aux pratiquants avancés et aux enseignants de toutes les lignées de Wing Chun. L'enseignement se fait en anglais ou en allemand.
+
+- Vous nous écrivez où vous pratiquez et ce qui vous intéresse.
+- Nous fixons ensemble le thème, la date et le cadre du stage.
+- Vous préférez apprendre seul ? Des cours particuliers sont possibles en Allemagne.
+
+@ Demander un stage > seminars.html#seminar-form
+
+## Représentant | Représentez le Cho Gar dans votre pays
+
+Nous cherchons quelques personnes sérieuses qui souhaitent apprendre ce style en profondeur et le transmettre dans leur pays. Sifu Nils Ring les prépare, puis les emmène auprès de sa famille de Kung Fu en Asie. L'admission reste toujours la décision de la famille.
+
+Il n'est pas nécessaire d'avoir votre propre école. Il faut de l'expérience, de la patience et l'envie de continuer à apprendre.
+
+@ Envoyer ma candidature > seminars.html#seminar-form
+
+## Questions | Questions fréquentes
+
+### Quelle est la différence avec le Wing Chun d'Ip Man ?
+Les deux ont les mêmes racines et partagent la ligne centrale, le relâchement et le Chi Sau. Le Cho Gar est resté dans une famille et met davantage l'accent sur les capacités que sur les enchaînements fixes.
+
+### Puis-je commencer en tant que débutant ?
+Oui. On commence par la position, la structure et la coordination. Aucune connaissance préalable n'est nécessaire.
+
+### Dois-je abandonner mon style actuel ?
+Non. Beaucoup de principes vous sembleront familiers. Les stages sont ouverts à toutes les lignées.
+
+### Dans quelle langue dois-je écrire ?
+En anglais ou en allemand, si possible. Le formulaire est en anglais.
+
+=== /es/
+lang: es
+name: Español
+crumb: Representación oficial de la familia Cho
+title: Cho Gar Wing Chun – Seminarios en España y Europa
+description: El Wing Chun de la familia Cho (Ban Chung) con Sifu Nils Ring: seminarios en tu escuela en toda Europa y el camino para representar el estilo.
+updated: 2026-12-30
+nav: El estilo > /es/#stil | Seminarios > /es/#seminare | Representar el estilo > /es/#repraesentant | Galería > gallery.html | Contacto > contact.html
+pages: Páginas
+footer: Representación oficial del Cho Gar Wing Chun en Alemania. Seminarios en toda Europa.
+
+# Cho Gar Wing Chun en Europa
+
+> El Wing Chun de la familia Cho, también llamado Ban Chung Wing Chun, es casi desconocido en Europa. Sifu Nils Ring es miembro de la familia y transmite su arte en persona.
+
+## El estilo | ¿Qué es el Cho Gar Wing Chun?
+
+Cho Gar significa «familia Cho». Según la tradición familiar, su Wing Chun se remonta a los juncos rojos en los que las compañías de ópera cantonesa recorrían el sur de China en el siglo XIX. Desde entonces se ha transmitido dentro de la familia y nunca se ha enseñado a gran escala.
+
+En el entrenamiento, las habilidades cuentan más que las técnicas. Una técnica se aprende; una habilidad se desarrolla: estructura, relajación, equilibrio, sentido del momento y sensibilidad a la presión. El Chi Sau, las formas y las armas del sistema forman parte de ello.
+
+!! images/gallery/chi-sau-pavilion-2026.jpg | Práctica de Chi Sau bajo un pabellón en Singapur
+
+## Tu maestro | Sifu Nils Ring
+
+### Familia Cho
+Fue aceptado en 2025 en una ceremonia del té y es el representante oficial de la familia Cho en Alemania.
+
+### Familia Ip Man
+Fue aceptado en 2008 en Foshan, la ciudad de Ip Man, y fue el primer alemán en serlo.
+
+### VTAA y Five Thunder
+Chief Instructor de la Ving Tsun Athletic Association (Hong Kong) en Alemania y representante alemán de la Five Thunder Chinese Martial Arts Association.
+
+Practica artes marciales desde hace más de 35 años. Su escuela está cerca de Marburgo, en Alemania.
+
+## Seminarios | Lleva el Cho Gar a tu escuela
+
+Sifu Nils Ring viaja para impartir seminarios en escuelas y clubes de España y del resto de Europa. Pueden participar principiantes, practicantes avanzados e instructores de todos los linajes de Wing Chun. Las clases son en inglés o en alemán.
+
+- Nos escribes dónde entrenas y qué os interesa.
+- Acordamos juntos el tema, la fecha y las condiciones.
+- Si prefieres aprender a solas, también hay clases particulares en Alemania.
+
+@ Solicitar un seminario > seminars.html#seminar-form
+
+## Representante | Representa el Cho Gar en tu país
+
+Buscamos a unas pocas personas serias que quieran aprender el estilo a fondo y transmitirlo en su país. Sifu Nils Ring las prepara y después las lleva con su familia de Kung Fu en Asia. La admisión es siempre decisión de la familia.
+
+No necesitas tener una escuela propia. Sí hacen falta experiencia, paciencia y ganas de seguir aprendiendo.
+
+@ Enviar mi solicitud > seminars.html#seminar-form
+
+## Preguntas | Preguntas frecuentes
+
+### ¿En qué se diferencia del Wing Chun de Ip Man?
+Ambos tienen las mismas raíces y comparten la línea central, la relajación y el Chi Sau. El Cho Gar se quedó en una familia y da más importancia a las habilidades que a las secuencias fijas.
+
+### ¿Puedo empezar sin experiencia?
+Sí. Se empieza por la postura, la estructura y la coordinación. No hacen falta conocimientos previos.
+
+### ¿Tengo que dejar mi estilo actual?
+No. Muchos principios te resultarán familiares. Los seminarios están abiertos a todos los linajes.
+
+### ¿En qué idioma debo escribir?
+En inglés o en alemán, si es posible. El formulario está en inglés.
+
+=== /it/
+lang: it
+name: Italiano
+crumb: Rappresentanza ufficiale della famiglia Cho
+title: Cho Gar Wing Chun – Seminari in Italia e in Europa
+description: Il Wing Chun della famiglia Cho (Ban Chung) con Sifu Nils Ring: seminari nella tua scuola in tutta Europa e il percorso per rappresentare lo stile.
+updated: 2026-12-30
+nav: Lo stile > /it/#stil | Seminari > /it/#seminare | Rappresentare lo stile > /it/#repraesentant | Galleria > gallery.html | Contatti > contact.html
+pages: Pagine
+footer: Rappresentanza ufficiale del Cho Gar Wing Chun in Germania. Seminari in tutta Europa.
+
+# Cho Gar Wing Chun in Europa
+
+> Il Wing Chun della famiglia Cho, chiamato anche Ban Chung Wing Chun, in Europa è quasi sconosciuto. Sifu Nils Ring è membro della famiglia e ne trasmette l'arte di persona.
+
+## Lo stile | Che cos'è il Cho Gar Wing Chun?
+
+Cho Gar significa «famiglia Cho». Secondo la tradizione familiare, il suo Wing Chun risale alle giunche rosse con cui le compagnie dell'opera cantonese viaggiavano nel sud della Cina nel XIX secolo. Da allora è stato tramandato all'interno della famiglia e non è mai stato insegnato su larga scala.
+
+Nell'allenamento le abilità contano più delle tecniche. Una tecnica si impara, un'abilità si sviluppa: struttura, rilassamento, equilibrio, tempismo e sensibilità alla pressione. Ne fanno parte il Chi Sau, le forme e le armi del sistema.
+
+!! images/gallery/chi-sau-pavilion-2026.jpg | Pratica di Chi Sau sotto un padiglione a Singapore
+
+## Il tuo maestro | Sifu Nils Ring
+
+### Famiglia Cho
+Accolto nel 2025 con una cerimonia del tè, è il rappresentante ufficiale della famiglia Cho in Germania.
+
+### Famiglia Ip Man
+Accolto nel 2008 a Foshan, la città di Ip Man, è stato il primo tedesco a farne parte.
+
+### VTAA e Five Thunder
+Chief Instructor della Ving Tsun Athletic Association (Hong Kong) in Germania e rappresentante tedesco della Five Thunder Chinese Martial Arts Association.
+
+Pratica le arti marziali da oltre 35 anni. La sua scuola si trova vicino a Marburgo, in Germania.
+
+## Seminari | Porta il Cho Gar nella tua scuola
+
+Sifu Nils Ring viaggia per tenere seminari in scuole e associazioni in Italia, in Svizzera e nel resto d'Europa. Possono partecipare principianti, praticanti avanzati e insegnanti di tutti i lignaggi di Wing Chun. Le lezioni si tengono in inglese o in tedesco.
+
+- Ci scrivi dove ti alleni e che cosa vi interessa.
+- Concordiamo insieme tema, data e condizioni.
+- Se preferisci imparare da solo, sono possibili lezioni private in Germania.
+
+@ Richiedi un seminario > seminars.html#seminar-form
+
+## Rappresentante | Rappresenta il Cho Gar nel tuo paese
+
+Cerchiamo poche persone serie che vogliano imparare a fondo lo stile e trasmetterlo nel proprio paese. Sifu Nils Ring le prepara e poi le accompagna dalla sua famiglia di Kung Fu in Asia. L'ammissione è sempre una decisione della famiglia.
+
+Non serve avere una scuola propria. Servono esperienza, pazienza e voglia di continuare a imparare.
+
+@ Invia la candidatura > seminars.html#seminar-form
+
+## Domande | Domande frequenti
+
+### Qual è la differenza rispetto al Wing Chun di Ip Man?
+Entrambi hanno le stesse radici e condividono la linea centrale, il rilassamento e il Chi Sau. Il Cho Gar è rimasto in una famiglia e dà più peso alle abilità che alle sequenze fisse.
+
+### Posso iniziare da principiante?
+Sì. Si comincia da posizione, struttura e coordinazione. Non servono conoscenze precedenti.
+
+### Devo abbandonare il mio stile attuale?
+No. Molti principi ti saranno familiari. I seminari sono aperti a tutti i lignaggi.
+
+### In quale lingua devo scrivere?
+In inglese o in tedesco, se possibile. Il modulo è in inglese.
