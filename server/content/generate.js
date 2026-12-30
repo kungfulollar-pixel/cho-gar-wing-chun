@@ -154,6 +154,29 @@ function stamp(html) {
 
 const between = (html, from, to) => html.slice(html.indexOf(from), html.indexOf(to) + to.length);
 
+/* ---------- language bar at the top of every page ---------- */
+
+/* Drawn as SVG because Windows does not show flag emojis. */
+const FLAGS = {
+  en: '<path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#C8102E" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#C8102E" stroke-width="8" d="M30 0v40M0 20h60"/>',
+  de: '<path d="M0 0h60v14H0z"/><path fill="#D00" d="M0 13h60v14H0z"/><path fill="#FFCE00" d="M0 27h60v13H0z"/>',
+  fr: '<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#002395" d="M0 0h20v40H0z"/><path fill="#ED2939" d="M40 0h20v40H40z"/>',
+  es: '<path fill="#AA151B" d="M0 0h60v40H0z"/><path fill="#F1BF00" d="M0 10h60v20H0z"/>',
+  it: '<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#CE2B37" d="M40 0h20v40H40z"/>'
+};
+
+function languageBar(current) {
+  const items = [['en', 'English', '/'], ...languages.map((p) => [p.meta.lang, p.meta.name, p.path])];
+  return '<style>.lang-bar{background:#080706;border-bottom:1px solid rgba(212,175,55,.15)}.lang-bar .container{display:flex;justify-content:flex-end;gap:6px;padding-top:6px;padding-bottom:6px}' +
+    '.lang-bar a{display:flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid transparent;border-radius:6px;font-size:.82rem;line-height:1.2;color:var(--color-text-muted)}' +
+    '.lang-bar a:hover,.lang-bar a[aria-current]{color:var(--color-gold-soft);border-color:rgba(212,175,55,.45)}.lang-bar svg{width:24px;height:16px;border-radius:2px;flex:none}.lang-bar b{display:none;font-weight:600}' +
+    '@media(max-width:620px){.lang-bar .container{justify-content:center;gap:2px}.lang-bar a{padding:8px}.lang-bar span{display:none}.lang-bar b{display:inline}}</style>\n' +
+    '  <div class="lang-bar"><nav class="container" aria-label="Language">' +
+    items.map(([code, name, path]) => '<a href="' + path + '" hreflang="' + code + '" lang="' + code + '" aria-label="' + name + '"' + (code === current ? ' aria-current="true"' : '') + '>' +
+      '<svg viewBox="0 0 60 40" aria-hidden="true">' + FLAGS[code] + '</svg><span>' + name + '</span><b>' + code.toUpperCase() + '</b></a>').join('') +
+    '</nav></div>\n\n  ';
+}
+
 /* ---------- shared parts of the existing pages ---------- */
 
 const footerLinks = pages.filter((p) => p.meta.lang === 'en')
@@ -167,6 +190,9 @@ for (const name of readdirSync(root).filter((n) => n.endsWith('.html') && !n.sta
   if (!html.includes('data-languages')) {
     html = html.replace('<p class="footer-legal">', switcher + '\n        <p class="footer-legal">');
     html = html.replace(/(<h2>Navigation<\/h2>\s*<ul>\n)/, '$1' + footerLinks);
+  }
+  if (!html.includes('class="lang-bar"')) {
+    html = html.replace('<header class="site-header">', () => languageBar('en') + '<header class="site-header">');
   }
   if (name === 'index.html') {
     html = html.replace('<li><a href="/">Home</a></li>', '<li><a href="/" class="active">Home</a></li>');
@@ -220,7 +246,7 @@ for (const page of pages) {
     '  <meta property="og:locale" content="' + locale[meta.lang] + '">\n' +
     '  <meta name="twitter:card" content="summary_large_image">\n' +
     '  <link rel="stylesheet" href="css/fonts.css">\n  <link rel="stylesheet" href="css/style.css">\n' +
-    '  <script type="application/ld+json">\n' + jsonLd(page) + '\n  </script>\n</head>\n<body>\n\n  ' +
+    '  <script type="application/ld+json">\n' + jsonLd(page) + '\n  </script>\n</head>\n<body>\n\n  ' + languageBar(meta.lang) +
     header + '\n\n' + renderBody(page) + '\n\n  ' + footer + scripts;
 
   const file = path.endsWith('/') ? path + 'index.html' : path;
